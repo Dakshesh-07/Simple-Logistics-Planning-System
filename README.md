@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Simple Logistics Planning System
 
 A Python-based logistics planning system that optimizes delivery routes for a single warehouse and multiple destinations.
@@ -70,3 +71,7 @@ destinations = [
 ## License
 
 MIT License
+=======
+# Simple-Logistics-Planning-System
+ This report presents the development of a simple planning system for a logistics problem. The  problem involves determining the optimal route for delivering packages from a warehouse to  multiple destinations and returning to the warehouse while minimizing the total travel distance 
+>>>>>>> 5a37e62da900a7fdf8729e2cd4b22063535353d8
